@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Robótica Avanzada</title>
+</head>
+<body>
+<div class="container">
+    <header class="superior">
+        <h1>La cuarta revolución industrial • Industria 4.0</h1>
+        <h3>La robótica avanzada</h3>
+    </header>
+    <nav class="menu">
+        <ul>
+            <li><a href="#fundamentos">Fundamentos y Contexto</a></li>
+            <li><a href="#arquitectura">Arquitectura técnica</a></li>
+            <li><a href="#aplicaciones">Aplicaciones</a></li>
+        </ul>
+    </nav>
+    <main class="sub-container">
+
+        <section id="fundamentos" class="definicion">
+            <div class="imagen">
+                <img class="imagen-1" src="robot_1.webp" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">¿que es la robótica avanzada?</h3>
+                <p class="informacion">La robótica avanzada se caracteriza por la convergencia de hardware de alto rendimiento 
+                    y software de inteligencia artificial, permitiendo que las máquinas interactúen con el mundo real 
+                    de manera dinámica y adaptativa. A diferencia de la robótica 
+                    tradicional, que es determinista, rígida y opera en entornos 
+                    segregados (jaulas), la avanzada utiliza sensorización profunda 
+                    para "entender" su contexto y modificar su comportamiento ante 
+                    imprevistos
+                </p>
+            </div>
+        </section>
+
+        <section class="relacion">
+            <div class="imagen">
+                <img class="imagen-1" src="big-data.png" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">La Robótica Avanzada y la Industria 4.0</h3>
+                <p class="informacion">La robótica avanzada es un componente activo de la Cuarta Revolución 
+                    Industrial, integrándose en un ecosistema que incluye Big Data, IA, computación en la 
+                    nube e IoT para permitir una producción flexible y personalizada en tiempo real
+                </p>
+            </div>
+        </section>
+
+        <section class="autonomia">
+            <div class="imagen">
+                <img class="imagen-1" src="autonomia.webp" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">La Autonomía en la Robótica Avanzada</h3>
+                <p class="informacion">Se define como la capacidad de un robot para operar e interactuar de forma 
+                    independiente sin intervención humana directa. Los niveles de autonomía (según marcos como ALFUS) 
+                    varían desde el nivel 1-2 (control remoto) hasta el nivel 10 (autonomía total), donde el sistema
+                    decide y actúa ignorando al humano completamente.
+                </p>
+            </div>
+        </section>
+
+        <section class="sistemas_ciberfisicos">
+            <div class="imagen">
+                <img class="imagen-1" src="iron-man-3-extremis.jpg" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Sistemas Ciberfísicos</h3>
+                <p class="informacion">Actúan como el puente entre el mundo digital y el físico; 
+                    un robot integrado en un CPS comunica su estado, consume datos de la cadena 
+                    de suministro y coordina su actividad con otras máquinas a través de la nube
+                </p>
+            </div>
+        </section>
+
+        <section class="tipos-de-robots">
+            <div class="imagen">
+                <img class="imagen-1" src="1-Tipos-de-robots-P-removebg-preview.png" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Tipos de Robots</h3>
+                <p class="informacion">
+                <ul>
+                    <li><b>Móviles Autónomos (AMR):</b> Navegan sin infraestructura física (como cintas magnéticas) usando sensores avanzados.</li>
+                    <li><b>Industriales Inteligentes:</b> Brazos con IA para ensamblajes complejos e inspecciones de calidad.</li>
+                    <li><b>Humanoides:</b> Imitan la forma humana para operar en entornos diseñados para personas.</li>
+                    <li><b>Robots de servicio:</b> Aplicados en salud, limpieza y hostelería.</li>
+                    <li><b>Cobots:</b> Diseñados para trabajar de forma segura junto a humanos.</li>
+                </ul>
+                </p>
+            </div>
+        </section>
+
+        <section class="componentes">
+            <div class="imagen">
+                <img class="imagen-1" src="partes-de-un-robot.jpg" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Principales Componentes</h3>
+                <p class="informacion"> El núcleo de la robótica avanzada reside en el 
+                    ciclo operativo de percepción (captar datos), planificación (diseñar rutas), 
+                    control (ejecutar movimientos) y aprendizaje (mejorar mediante IA)
+                </p>
+            </div>
+        </section>
+
+        <section class="evolucion">
+            <div class="imagen">
+                <img class="imagen-1" src="mems.png" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Evolución de la Última Década</h3>
+                <p class="informacion">Destaca la miniaturización mediante sistemas MEMS, 
+                    la conectividad 5G que ofrece latencias ultrabajas para control en 
+                    tiempo real, y el edge computing para procesar datos sensoriales pesados 
+                    cerca del robot
+                </p>
+            </div>
+        </section>
+
+        <section id="arquitectura" class="navegación">
+            <h2 class="titulo-nav">Arquitectura técnica</h2>
+        </section>
+
+        <section class="sensores">
+            <div class="imagen">
+                <img class="imagen-1" src="sensores.webp" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Sensores y sus Funciones</h3>
+                <p class="informacion">Son transductores que convierten 
+                    fenómenos físicos en señales eléctricas. Los tipos 
+                    clave incluyen visuales (2D/3D) para reconocimiento, 
+                    LIDAR para mapas de alta precisión (SLAM), IMU para 
+                    orientación y equilibrio, y sensores de fuerza/par 
+                    para interacciones seguras
+                </p>
+            </div>
+        </section>
+        
+        <section class="actuadores">
+            <div class="modelo_3d">
+                <model-viewer
+                src="Industrial machine.glb"
+                camera-controls
+                auto-rotate
+                >
+                </model-viewer>
+                </div>
+            <div class="textos">
+                <h3 class="titulos">Actuadores</h3>
+                <p class="informacion">Son los "músculos" de la máquina 
+                    que convierten energía en movimiento. Se utilizan 
+                    motores eléctricos y servomotores para precisión, 
+                    sistemas hidráulicos para grandes fuerzas y 
+                    neumáticos para movimientos rápidos y garras 
+                    de succión
+                </p>
+            </div>
+        </section>
+
+        <section class="unidad">
+            <div class="imagen">
+                <img class="imagen-1" src="procesador-amd-ryzen-9-7950x3d-5_1024x.webp" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Unidades de Control</h3>
+                <p class="informacion">Actúa como el cerebro; incluye 
+                    microcontroladores para tareas básicas, CPUs para 
+                    lógica de navegación y GPUs para ejecutar redes 
+                    neuronales y visión artificial masiva.
+                </p>
+            </div>
+        </section>
+        
+        <section class="software">
+            <div class="imagen">
+                <img class="imagen-1" src="software.png" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Software y Algoritmos</h3>
+                <p class="informacion">El control en lazo cerrado 
+                    permite corregir acciones basadas en sensores. 
+                    El controlador PID (Proporcional-Integral-Derivativo)
+                    es el más común para mantener la estabilidad, 
+                    mientras que el Control Predictivo de Modelos 
+                    (MPC) se usa para planificar trayectorias fluidas
+                </p>
+            </div>
+        </section>
+        
+        <section class="ia-ml">
+            <div class="imagen">
+                <img class="imagen-1" src="Tony-Stark-Jarvis-Iron-Man-.avif" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Inteligencia Artificial y Machine Learning</h3>
+                <p class="informacion">Las redes neuronales permiten 
+                    el reconocimiento de patrones, mientras que el 
+                    aprendizaje por refuerzo permite al robot 
+                    aprender tareas por ensayo y error. La visión por 
+                    computador es vital para manipular objetos según 
+                    su contexto
+                </p>
+            </div>
+        </section>
+        
+        <section class="ciclo">
+            <div class="imagen">
+                <img class="imagen-1" src="Funciones-de-un-robot-percepcion-procesamiento-y-control-720x1080.jpg" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Ciclo Operativo de un Robot</h3>
+                <p class="informacion">
+                    Se basa en la secuencia continua de percibir el 
+                    entorno, procesar la información, decidir la 
+                    acción óptima y actuar físicamente
+                </p>
+            </div>
+        </section>
+ 
+        <section id="aplicaciones" class="navegación">
+            <h2 class="titulo-nav">Aplicaciones, Impactos y Retos</h2>
+        </section>
+
+        <section class="sector">
+            <div class="imagen">
+                <img class="imagen-1" src="agbot.png" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Aplicaciones por Sectores</h3>
+                <p class="informacion">
+                    <ul>
+                        <li><b>Medicina:</b> Cirugía de precisión, rehabilitación y desinfección.</li>
+                        <li><b>Logística e Industria:</b> Gestión de almacenes 24/7 y transporte autónomo de materiales.</li>
+                        <li><b>Agricultura:</b> Drones para monitoreo y robots cosechadores (AgBot).</li>
+                        <li><b>Servicios y Exploración:</b> Hostelería, rescate en zonas de desastre y exploración espacial u oceánica.</li>
+                    </ul>
+                </p>
+            </div>
+        </section>
+ 
+        <section class="cobots">
+            <div class="imagen">
+                <img class="imagen-1" src="Intro-Pic-Cobot-Page-1.png" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Robots Colaboradores</h3>
+                <p class="informacion">Se caracterizan por su fácil 
+                    programación (guía manual) y su capacidad para 
+                    asistir al humano en tareas repetitivas o 
+                    ergonómicamente difíciles sin necesidad de barreras
+                    físicas.
+                </p>
+            </div>
+        </section>
+
+        <section class="ventajas">
+            <div class="imagen">
+                <img class="imagen-1" src="concepto-de-robots-colaborativos.jpg" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Ventajas Principales</h3>
+                <p class="informacion">
+                    <ul>
+                        <li><b>Productividad 24/7:</b> Operan sin pausas, aumentando la producción.</li>
+                        <li><b>Precisión y Calidad:</b> Reducen errores humanos en tareas repetitivas.</li>
+                        <li><b>Seguridad:</b> Asumen tareas peligrosas, minimizando riesgos laborales.</li>
+                        <li><b>Flexibilidad:</b> Reprogramables para diversas tareas según demanda.</li>
+                    </ul>
+                </p>
+            </div>
+        </section>
+ 
+        <section class="retos">
+            <div class="textos">
+                <h3 class="titulos">Retos éticos y Sociales</h3>
+                <p class="informacion">El desempleo tecnológico requiere 
+                    políticas de reentrenamiento. También preocupan los 
+                    sesgos en la IA que pueden llevar a decisiones 
+                    injustas y la responsabilidad legal ante accidentes 
+                    de sistemas autónomos.
+                </p>
+            </div>
+        </section>
+ 
+        <section class="educacion">
+            <div class="imagen">
+                <img class="imagen-1" src="CIENCIAS-DE-LA-COMPUTACION.jpg" alt="">
+            </div>
+            <div class="textos">
+                <h3 class="titulos">Requisitos Educativos</h3>
+                <p class="informacion">
+                    Se requieren conocimientos en robótica, programación, 
+                    IA, mecatrónica y ciberseguridad. Las universidades 
+                    están adaptando sus currículos para formar 
+                    profesionales capaces de diseñar, operar y mantener 
+                    estos sistemas avanzados.
+                </p>
+            </div>
+        </section>
+ 
+    </main>
+    <footer>
+        <p>Revolución 4.0 - Luciano Bejarano</p>
+    </footer>
+</div>
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
